@@ -6,8 +6,9 @@ Welcome to the RiotApiChallenge wiki!
 
 ### Internal
 
-Endpoint: http://guesstheurf.azurewebsites.net/api/account/register
-Data:
+**Endpoint**: http://guesstheurf.azurewebsites.net/api/account/register
+
+**Data**:
 
     string username
     string password
@@ -15,8 +16,9 @@ Data:
 
 ### External
 
-Endpoint: http://guesstheurf.azurewebsites.net/api/account/registerexternal
-Data:
+**Endpoint**: http://guesstheurf.azurewebsites.net/api/account/registerexternal
+
+**Data**:
 
     string username
     string provider
@@ -26,8 +28,9 @@ Data:
 
 ### Internal
 
-Endpoint: http://guesstheurf.azurewebsites.net/token
-Data:
+**Endpoint**: http://guesstheurf.azurewebsites.net/token
+
+**Data**:
 
     string username
     string password
