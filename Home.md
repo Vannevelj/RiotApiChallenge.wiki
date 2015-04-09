@@ -9,12 +9,9 @@ Welcome to the RiotApiChallenge wiki!
 Endpoint: http://guesstheurf.azurewebsites.net/api/account/register
 Data:
 
-	public class UserModel
-	{
-		public string Username { get; set; }	
-		public string Password { get; set; }
-		public string ConfirmPassword { get; set; }
-	}
+    string username
+    string password
+    string confirmpassword
 
 ### External
 
